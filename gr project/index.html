@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Recipe Book</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">The Recipe Book</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero"  style="background: url('img/hero.jpg') center/cover no-repeat;">
+        <div class="hero-content">
+            <h2>Discover, Cook & Enjoy</h2>
+            <p>Your ultimate collection of homemade recipes, crafted with love.</p>
+            <button id="explore-btn">Explore Recipes</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="categories">
+        <h2>Recipe Categories</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="img/breakfast.jpg" alt="Breakfast recipes">
+                <h3>Breakfast</h3>
+            </div>
+            <div class="category-card">
+                <img src="img/lunchh.avif" alt="Lunch recipes">
+                <h3>Lunch</h3>
+            </div>
+            <div class="category-card">
+                <img src="img/dinner.avif" alt="Dinner recipes">
+                <h3>Dinner</h3>
+            </div>
+            <div class="category-card">
+                <img src="img/dessert.jpg" alt="Dessert recipes">
+                <h3>Desserts</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section id="featured" class="featured">
+        <h2>Featured Recipes</h2>
+        <input type="text" id="searchInput" placeholder="Search recipes...">
+        <div class="recipe-grid">
+            <div class="recipe-card">
+                <img src="img/pasta.webp" alt="Creamy Pasta">
+                <h3>Creamy Garlic Pasta</h3>
+                <p>Rich and delicious pasta in creamy garlic sauce.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+            <div class="recipe-card">
+                <img src="img/salad.jpg" alt="Fresh Salad">
+                <h3>Fresh Green Salad</h3>
+                <p>A refreshing mix of greens and light dressing.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+            <div class="recipe-card">
+                <img src="img/cake.jpg" alt="Chocolate Cake">
+                <h3>Chocolate Fudge Cake</h3>
+                <p>Moist and rich chocolate layers with fudge frosting.</p>
+                <button class="view-btn">View Recipe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About The Recipe Book</h2>
+            <p>Welcome to <strong>The Recipe Book</strong> — a collection of delicious homemade dishes from around the world. Whether you’re a beginner or an experienced chef, you’ll find inspiration in every recipe. Each meal is made to be shared and enjoyed.</p>
+        </div>
+        <img src="img/about.webp" alt="Cooking image" class="about-img">
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Stay Connected</h2>
+        <p>Subscribe to receive new recipes and updates directly to your inbox.</p>
+        <form id="newsletterForm">
+            <input type="email" id="emailInput" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <p id="message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 The Recipe Book. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
